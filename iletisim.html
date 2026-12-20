@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fenerbahçe SK | Taraftar İletişim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jpg" alt="Fenerbahçe Spor Kulübü Arması">
+      </a>
+      <div class="nav-butonlar">
+        <button id="tema-buton" class="tema-btn" type="button">Karanlık Mod</button>
+        <button id="mobil-menu-buton" class="mobil-menu-btn" type="button">Menü</button>
+      </div>
+      <ul id="nav-linkleri" class="nav-linkleri">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="kadro.html">Kadro</a></li>
+        <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2 class="baslik-bolum">Taraftar Görüş ve İletişim Formu</h2>
+      <div class="form-kapsayici">
+        <form id="iletisim-form" novalidate>
+          <div class="form-grup">
+            <label for="ad-soyad">Ad Soyad</label>
+            <input type="text" id="ad-soyad" name="adSoyad" required minlength="3" placeholder="Adınız ve soyadınız">
+            <span id="hata-ad" class="hata-metni"></span>
+          </div>
+
+          <div class="form-grup">
+            <label for="eposta">E-Posta Adresi</label>
+            <input type="email" id="eposta" name="eposta" required placeholder="ornek@eposta.com">
+            <span id="hata-eposta" class="hata-metni"></span>
+          </div>
+
+          <div class="form-grup">
+            <label for="konu">Konu</label>
+            <select id="konu" name="konu" required>
+              <option value="Genel Görüş">Genel Görüş ve Öneri</option>
+              <option value="Taraftar Kart">Taraftar Kart İşlemleri</option>
+              <option value="Stadyum ve Bilet">Stadyum ve Bilet Bilgisi</option>
+            </select>
+          </div>
+
+          <div class="form-grup">
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" name="mesaj" rows="4" required minlength="15" placeholder="Mesajınızı en az 15 karakter olacak şekilde yazın..."></textarea>
+            <span id="hata-mesaj" class="hata-metni"></span>
+          </div>
+
+          <button type="submit" class="btn-ana">Mesajı Gönder</button>
+          <div id="form-basari" class="basari-kutusu"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Fenerbahçe Tanıtım Portalı </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fenerbahçe SK | Futbol Kadrosu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jpg" alt="Fenerbahçe Spor Kulübü Arması">
+      </a>
+      <div class="nav-butonlar">
+        <button id="tema-buton" class="tema-btn" type="button">Karanlık Mod</button>
+        <button id="mobil-menu-buton" class="mobil-menu-btn" type="button">Menü</button>
+      </div>
+      <ul id="nav-linkleri" class="nav-linkleri">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="kadro.html" class="aktif">Kadro</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2 class="baslik-bolum">A Takım Futbol Kadrosu</h2>
+      <div class="filtre-alani">
+        <input type="text" id="oyuncu-arama" class="arama-input" placeholder="Futbolcu adı ara...">
+        <select id="mevki-filtre" class="mevki-select">
+          <option value="Tümü">Tüm Mevkiler</option>
+          <option value="Kaleci">Kaleci</option>
+          <option value="Defans">Defans</option>
+          <option value="Orta Saha">Orta Saha</option>
+          <option value="Forvet">Forvet</option>
+        </select>
+      </div>
+
+      <p id="kadro-durum" class="durum-mesaji">Kadro bilgileri yükleniyor...</p>
+      <div id="kadro-listesi" class="kadro-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Fenerbahçe Tanıtım Portalı </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
