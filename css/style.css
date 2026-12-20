@@ -1,0 +1,296 @@
+:root {
+  --fb-lacivert: #002d72;
+  --fb-sari: #ffed00;
+  --bg-renk: #f4f6f9;
+  --kart-bg: #ffffff;
+  --metin-renk: #1e293b;
+  --ikincil-metin: #475569;
+  --sinir-renk: #cbd5e1;
+  --hata-renk: #dc2626;
+  --basari-renk: #16a34a;
+  --gecis: all 0.3s ease;
+}
+
+body.karanlik-mod {
+  --bg-renk: #0f172a;
+  --kart-bg: #1e293b;
+  --metin-renk: #f1f5f9;
+  --ikincil-metin: #94a3b8;
+  --sinir-renk: #334155;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-renk);
+  color: var(--metin-renk);
+  line-height: 1.6;
+  transition: var(--gecis);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.2rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+header {
+  background-color: var(--fb-lacivert);
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 46px;
+  width: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #ffffff;
+  transition: var(--gecis);
+}
+
+.logo img:hover {
+  transform: scale(1.06);
+}
+
+.nav-linkleri {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-linkleri a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  transition: var(--gecis);
+}
+
+.nav-linkleri a:hover,
+.nav-linkleri a.aktif {
+  background-color: var(--fb-sari);
+  color: var(--fb-lacivert);
+}
+
+.nav-butonlar {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.tema-btn,
+.mobil-menu-btn {
+  background-color: transparent;
+  border: 1.5px solid var(--fb-sari);
+  color: var(--fb-sari);
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  transition: var(--gecis);
+}
+
+.tema-btn:hover,
+.mobil-menu-btn:hover {
+  background-color: var(--fb-sari);
+  color: var(--fb-lacivert);
+}
+
+.mobil-menu-btn {
+  display: none;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--fb-lacivert) 65%, #001a44 100%);
+  color: #ffffff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  border-bottom: 5px solid var(--fb-sari);
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.hero h1 {
+  color: var(--fb-sari);
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 1.5rem auto;
+  color: #e2e8f0;
+}
+
+.btn-ana {
+  display: inline-block;
+  background-color: var(--fb-sari);
+  color: var(--fb-lacivert);
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--gecis);
+}
+
+.btn-ana:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 237, 0, 0.35);
+}
+
+.btn-ana:focus {
+  outline: 2px solid var(--fb-lacivert);
+  outline-offset: 2px;
+}
+
+body.karanlik-mod .btn-ana:focus {
+  outline-color: var(--fb-sari);
+}
+
+.baslik-bolum {
+  margin-bottom: 1.2rem;
+  border-left: 5px solid var(--fb-sari);
+  padding-left: 0.8rem;
+}
+
+.ozet-flex {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.bilgi-karti {
+  flex: 1;
+  background-color: var(--kart-bg);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--sinir-renk);
+  transition: var(--gecis);
+}
+
+.bilgi-karti:hover {
+  transform: translateY(-4px);
+  border-color: var(--fb-lacivert);
+}
+
+.bilgi-karti h3 {
+  color: var(--fb-lacivert);
+  margin-bottom: 0.5rem;
+}
+
+body.karanlik-mod .bilgi-karti h3 {
+  color: var(--fb-sari);
+}
+
+.stadyum-bolum {
+  margin-bottom: 2.5rem;
+}
+
+.stadyum-kutu {
+  background-color: var(--kart-bg);
+  border: 1px solid var(--sinir-renk);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.stadyum-kutu img {
+  width: 340px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.ikinci-paragraf {
+  margin-top: 0.7rem;
+}
+
+.sosyal-kartlar {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.sosyal-btn {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--kart-bg);
+  border: 1px solid var(--sinir-renk);
+  padding: 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--metin-renk);
+  font-weight: 600;
+  transition: var(--gecis);
+}
+
+.sosyal-btn img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.sosyal-btn:hover {
+  transform: translateY(-3px);
+  border-color: var(--fb-sari);
+  background-color: var(--fb-lacivert);
+  color: var(--fb-sari);
+}
+
+footer {
+  background-color: var(--fb-lacivert);
+  color: #e2e8f0;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: auto;
+  font-size: 0.9rem;
+}
