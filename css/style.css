@@ -286,6 +286,170 @@ body.karanlik-mod .bilgi-karti h3 {
   color: var(--fb-sari);
 }
 
+.filtre-alani {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--kart-bg);
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--sinir-renk);
+  margin-bottom: 1.5rem;
+}
+
+.arama-input,
+.mevki-select {
+  padding: 0.6rem 0.9rem;
+  border: 1.5px solid var(--sinir-renk);
+  border-radius: 6px;
+  font-family: inherit;
+  background-color: var(--bg-renk);
+  color: var(--metin-renk);
+  min-width: 220px;
+  transition: var(--gecis);
+}
+
+.arama-input:focus,
+.mevki-select:focus {
+  outline: none;
+  border-color: var(--fb-lacivert);
+}
+
+body.karanlik-mod .arama-input:focus,
+body.karanlik-mod .mevki-select:focus {
+  border-color: var(--fb-sari);
+}
+
+.kadro-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.oyuncu-karti {
+  background-color: var(--kart-bg);
+  border: 1px solid var(--sinir-renk);
+  border-radius: 10px;
+  padding: 1.2rem;
+  text-align: center;
+  transition: var(--gecis);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.oyuncu-karti:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.oyuncu-karti img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 0.8rem auto;
+  border: 3px solid var(--fb-lacivert);
+}
+
+.forma-no {
+  display: inline-block;
+  background-color: var(--fb-lacivert);
+  color: var(--fb-sari);
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.oyuncu-meta {
+  color: var(--ikincil-metin);
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0.9rem 0;
+}
+
+.durum-mesaji {
+  text-align: center;
+  padding: 2rem;
+  font-weight: 600;
+  color: var(--ikincil-metin);
+}
+
+.durum-mesaji.hata-durum {
+  color: var(--hata-renk);
+}
+
+.form-kapsayici {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--kart-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid var(--sinir-renk);
+}
+
+.form-grup {
+  margin-bottom: 1.2rem;
+}
+
+.form-grup label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.form-grup input,
+.form-grup select,
+.form-grup textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1.5px solid var(--sinir-renk);
+  border-radius: 6px;
+  font-family: inherit;
+  background-color: var(--bg-renk);
+  color: var(--metin-renk);
+  transition: var(--gecis);
+}
+
+.form-grup input:focus,
+.form-grup select:focus,
+.form-grup textarea:focus {
+  outline: none;
+  border-color: var(--fb-lacivert);
+}
+
+body.karanlik-mod .form-grup input:focus,
+body.karanlik-mod .form-grup select:focus,
+body.karanlik-mod .form-grup textarea:focus {
+  border-color: var(--fb-sari);
+}
+
+.hata-metni {
+  display: block;
+  color: var(--hata-renk);
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  min-height: 1.1rem;
+}
+
+.basari-kutusu {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border-radius: 6px;
+  background-color: rgba(22, 163, 74, 0.15);
+  border: 1px solid var(--basari-renk);
+  color: var(--basari-renk);
+  font-weight: 600;
+  display: none;
+}
+
+.basari-kutusu.goster {
+  display: block;
+}
+
 footer {
   background-color: var(--fb-lacivert);
   color: #e2e8f0;
@@ -293,4 +457,50 @@ footer {
   padding: 1.2rem;
   margin-top: auto;
   font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .kadro-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ozet-flex {
+    flex-direction: column;
+  }
+
+  .stadyum-kutu {
+    flex-direction: column;
+  }
+
+  .stadyum-kutu img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .mobil-menu-btn {
+    display: inline-block;
+  }
+
+  .nav-linkleri {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .nav-linkleri.acik {
+    display: flex;
+  }
+
+  .kadro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+  }
 }
