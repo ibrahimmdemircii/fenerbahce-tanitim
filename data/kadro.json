@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "ad": "Ederson Moraes",
+    "numara": 31,
+    "mevki": "Kaleci",
+    "ulke": "Brezilya",
+    "resim": "img/ederson.jpg"
+  },
+  {
+    "id": 2,
+    "ad": "Tarık Çetin",
+    "numara": 13,
+    "mevki": "Kaleci",
+    "ulke": "Türkiye",
+    "resim": "img/tarik.webp"
+  },
+  {
+    "id": 3,
+    "ad": "Mert Günok",
+    "numara": 34,
+    "mevki": "Kaleci",
+    "ulke": "Türkiye",
+    "resim": "img/mert.avif"
+  },
+  {
+    "id": 4,
+    "ad": "Milan Škriniar (C) - Kaptan",
+    "numara": 37,
+    "mevki": "Defans",
+    "ulke": "Slovakya",
+    "resim": "img/skriniar.jpg"
+  },
+  {
+    "id": 5,
+    "ad": "Nathan Aké",
+    "numara": 15,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "resim": "img/ake.jpg"
+  },
+  {
+    "id": 6,
+    "ad": "Kojo Oppong",
+    "numara": 21,
+    "mevki": "Defans",
+    "ulke": "Gana",
+    "resim": "img/oppong.webp"
+  },
+  {
+    "id": 7,
+    "ad": "Archie Brown",
+    "numara": 3,
+    "mevki": "Defans",
+    "ulke": "İngiltere",
+    "resim": "img/archie.webp"
+  },
+  {
+    "id": 8,
+    "ad": "Jayden Oosterwolde",
+    "numara": 24,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "resim": "img/jayden.jpg"
+  },
+  {
+    "id": 9,
+    "ad": "Mert Müldür",
+    "numara": 18,
+    "mevki": "Defans",
+    "ulke": "Türkiye",
+    "resim": "img/muldur.jpg"
+  },
+  {
+    "id": 10,
+    "ad": "Levent Mercan",
+    "numara": 22,
+    "mevki": "Defans",
+    "ulke": "Türkiye",
+    "resim": "img/levent.jpg"
+  },
+  {
+    "id": 11,
+    "ad": "Nélson Semedo",
+    "numara": 27,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "resim": "img/semedo.webp"
+  },
+  {
+    "id": 12,
+    "ad": "Yiğit Efe Demir",
+    "numara": 14,
+    "mevki": "Defans",
+    "ulke": "Türkiye",
+    "resim": "img/yigitefe.jpg"
+  },
+  {
+    "id": 13,
+    "ad": "Ognjen Mimović",
+    "numara": 77,
+    "mevki": "Defans",
+    "ulke": "Sırbistan",
+    "resim": "img/mimovic.webp"
+  },
+  {
+    "id": 14,
+    "ad": "N'Golo Kanté",
+    "numara": 91,
+    "mevki": "Orta Saha",
+    "ulke": "Fransa",
+    "resim": "img/kante.jpg"
+  },
+  {
+    "id": 15,
+    "ad": "Mattéo Guendouzi",
+    "numara": 6,
+    "mevki": "Orta Saha",
+    "ulke": "Fransa",
+    "resim": "img/guendouzi.jpg"
+  },
+  {
+    "id": 16,
+    "ad": "Marco Asensio",
+    "numara": 10,
+    "mevki": "Orta Saha",
+    "ulke": "İspanya",
+    "resim": "img/asensio.webp"
+  },
+  {
+    "id": 17,
+    "ad": "İsmail Yüksek",
+    "numara": 5,
+    "mevki": "Orta Saha",
+    "ulke": "Türkiye",
+    "resim": "img/ismail.webp"
+  },
+  {
+    "id": 18,
+    "ad": "Mert Hakan Yandaş",
+    "numara": 8,
+    "mevki": "Orta Saha",
+    "ulke": "Türkiye",
+    "resim": "img/hakan.jpg"
+  },
+  {
+    "id": 19,
+    "ad": "Bartuğ Elmaz",
+    "numara": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Türkiye",
+    "resim": "img/bartug.jpg"
+  },
+  {
+    "id": 20,
+    "ad": "Vedat Muriqi",
+    "numara": 19,
+    "mevki": "Forvet",
+    "ulke": "Kosova",
+    "resim": "img/vedat.webp"
+  },
+  {
+    "id": 21,
+    "ad": "Romelu Lukaku",
+    "numara": 9,
+    "mevki": "Forvet",
+    "ulke": "Belçika",
+    "resim": "img/lukaku.webp"
+  },
+  {
+    "id": 22,
+    "ad": "Kerem Aktürkoğlu",
+    "numara": 7,
+    "mevki": "Forvet",
+    "ulke": "Türkiye",
+    "resim": "img/kerem.jpg"
+  },
+  {
+    "id": 23,
+    "ad": "Mason Greenwood",
+    "numara": 11,
+    "mevki": "Forvet",
+    "ulke": "İngiltere",
+    "resim": "img/mason.jpg"
+  },
+  {
+    "id": 24,
+    "ad": "Oğuz Aydın",
+    "numara": 70,
+    "mevki": "Forvet",
+    "ulke": "Türkiye",
+    "resim": "img/oguz.jpg"
+  },
+  {
+    "id": 25,
+    "ad": "Dorgeles Nene",
+    "numara": 45,
+    "mevki": "Forvet",
+    "ulke": "Mali",
+    "resim": "img/nene.jpg"
+  },
+  {
+    "id": 26,
+    "ad": "İrfan Can Kahveci",
+    "numara": 17,
+    "mevki": "Forvet",
+    "ulke": "Türkiye",
+    "resim": "img/fincancan.jpg"
+  }
+]
