@@ -26,8 +26,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const kadroListesi = document.getElementById("kadro-listesi");
   const kadroDurum = document.getElementById("kadro-durum");
+  const oyuncuArama = document.getElementById("oyuncu-arama");
+  const mevkiFiltre = document.getElementById("mevki-filtre");
 
   let tumOyuncular = [];
+  let veriYuklendi = false;
 
   function kartlariOlustur(liste) {
     kadroListesi.replaceChildren();
@@ -35,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (liste.length === 0) {
       kadroDurum.style.display = "block";
       kadroDurum.classList.remove("hata-durum");
-      kadroDurum.textContent = "Gösterilecek futbolcu bulunamadı.";
+      kadroDurum.textContent = "Aramanıza uygun futbolcu bulunamadı.";
       return;
     }
 
@@ -69,6 +72,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  function filtreleVeGoster() {
+    if (!veriYuklendi) return;
+
+    const aranan = oyuncuArama.value.trim().toLocaleLowerCase("tr-TR");
+    const secilenMevki = mevkiFiltre.value;
+
+    const filtrelenmis = tumOyuncular.filter((oyuncu) => {
+      const isimUyumu = oyuncu.ad.toLocaleLowerCase("tr-TR").includes(aranan);
+      const mevkiUyumu = secilenMevki === "Tümü" || oyuncu.mevki === secilenMevki;
+      return isimUyumu && mevkiUyumu;
+    });
+
+    kartlariOlustur(filtrelenmis);
+  }
+
   async function kadroyuGetir() {
     kadroDurum.style.display = "block";
     kadroDurum.classList.remove("hata-durum");
@@ -80,8 +98,10 @@ document.addEventListener("DOMContentLoaded", () => {
         throw new Error("Kadro verisi sunucudan alınamadı (HTTP " + cevap.status + ").");
       }
       tumOyuncular = await cevap.json();
+      veriYuklendi = true;
       kartlariOlustur(tumOyuncular);
     } catch (hata) {
+      veriYuklendi = false;
       kadroListesi.replaceChildren();
       kadroDurum.style.display = "block";
       kadroDurum.classList.add("hata-durum");
@@ -91,5 +111,53 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (kadroListesi) {
     kadroyuGetir();
+    oyuncuArama.addEventListener("input", filtreleVeGoster);
+    mevkiFiltre.addEventListener("change", filtreleVeGoster);
+  }
+
+  const iletisimForm = document.getElementById("iletisim-form");
+
+  if (iletisimForm) {
+    iletisimForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const adInput = document.getElementById("ad-soyad");
+      const epostaInput = document.getElementById("eposta");
+      const mesajInput = document.getElementById("mesaj");
+
+      const hataAd = document.getElementById("hata-ad");
+      const hataEposta = document.getElementById("hata-eposta");
+      const hataMesaj = document.getElementById("hata-mesaj");
+      const formBasari = document.getElementById("form-basari");
+
+      hataAd.textContent = "";
+      hataEposta.textContent = "";
+      hataMesaj.textContent = "";
+      formBasari.classList.remove("goster");
+
+      let gecerli = true;
+
+      if (adInput.value.trim().length < 3) {
+        hataAd.textContent = "Lütfen en az 3 karakterden oluşan adınızı ve soyadınızı girin.";
+        gecerli = false;
+      }
+
+      const epostaDeseni = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!epostaDeseni.test(epostaInput.value.trim())) {
+        hataEposta.textContent = "Lütfen geçerli bir e-posta adresi girin.";
+        gecerli = false;
+      }
+
+      if (mesajInput.value.trim().length < 15) {
+        hataMesaj.textContent = "Mesajınız en az 15 karakter uzunluğunda olmalıdır.";
+        gecerli = false;
+      }
+
+      if (gecerli) {
+        formBasari.textContent = "Teşekkürler " + adInput.value.trim() + ", mesajınız başarıyla kulübümüze iletildi!";
+        formBasari.classList.add("goster");
+        iletisimForm.reset();
+      }
+    });
   }
 });
