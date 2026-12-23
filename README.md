@@ -47,7 +47,22 @@ Bu proje, hiçbir hazır CSS veya JavaScript çerçevesi (Bootstrap, Tailwind, j
 ---
 
 ## 5. Ekran Görüntüleri
-*(Projeyi teslim etmeden önce sitenin masaüstü ve mobil görünümlerine ait ekran görüntülerini `img/` klasörüne ekleyip buraya bağlayabilirsiniz.)*
+### Masaüstü Görünümleri
+
+**Ana Sayfa – Hero ve Kulüp Tarihi (Aydınlık Mod)**
+![Ana Sayfa Masaüstü Görünümü (Aydınlık Mod)](img/ekran-masaustu-anasayfa.png)
+
+**Ana Sayfa – Kulüp Başkanı Bölümü (Karanlık Mod)**
+![Kulüp Başkanı Bölümü Masaüstü Görünümü (Karanlık Mod)](img/ekran-masaustu-baskan-karanlik.png)
+
+**Ana Sayfa – Stadyum ve Sosyal Medya Bölümü (Karanlık Mod)**
+![Stadyum ve Sosyal Medya Masaüstü Görünümü (Karanlık Mod)](img/ekran-masaustu-stadyum-karanlik.jpg)
+
+### Mobil Görünümler
+
+| Kadro Sayfası (Açılır Mobil Menü) | İletişim Sayfası |
+| :---: | :---: |
+| <img src="img/ekran-mobil-kadro.jpg" alt="Kadro Sayfası Mobil Görünümü" width="280"> | <img src="img/ekran-mobil-iletisim.jpg" alt="İletişim Sayfası Mobil Görünümü" width="280"> |
 
 ---
 
